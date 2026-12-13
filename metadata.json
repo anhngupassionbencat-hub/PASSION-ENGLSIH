@@ -1,0 +1,6 @@
+{
+  "name": "Passion English Center — Anh Ngữ Passion",
+  "description": "Trung tâm Anh Ngữ Passion tại Long Nguyên. Đào tạo Tiếng Anh Lớp 1–12, Học 1 kèm 1 hoặc 1 kèm 2 và Luyện Thi IELTS theo phương pháp Học Nhanh – Hiểu Ngay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
